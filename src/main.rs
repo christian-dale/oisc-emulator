@@ -17,7 +17,7 @@ fn main() {
         let b = memory[pc + 2] as usize;
         let c = memory[pc + 3] as usize;
 
-        memory[c] = !(memory[a] & memory[b]);
+        memory[c] = !(memory[a] & memory[b]); // NAND operation
 
         memory[0] += 3; // Increment program counter
     }
